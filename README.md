@@ -774,3 +774,4 @@ Certain blockchain "features" can be considered "bugs" if misused correctly. Con
 
 - When receiving monero, be aware that it may be locked for an arbitrary time if the sender elected to, preventing you from spending that monero until the lock time expires. You may want to hold off acting upon such a transaction until the unlock time lapses. To get a sense of that time, you can consider the remaining blocktime until unlock as seen in the `show_transfers` command.
 # btm
+# btm
